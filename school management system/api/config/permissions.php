@@ -1,0 +1,25 @@
+<?php
+// permission => roles that hold it
+return [
+    'dashboard.view' => ['admin', 'registrar', 'hod', 'lecturer', 'bursar', 'auditor'],
+    'students.view' => ['admin', 'registrar', 'hod', 'lecturer', 'bursar', 'auditor'],
+    'students.create' => ['admin', 'registrar'],
+    'students.edit' => ['admin', 'registrar'],
+    'courses.view' => ['admin', 'registrar', 'hod', 'lecturer', 'bursar', 'auditor'],
+    'courses.manage' => ['admin', 'registrar'],
+    'registrations.view' => ['admin', 'registrar', 'hod', 'lecturer', 'auditor'],
+    'registrations.manage' => ['admin', 'registrar'],
+    'results.view' => ['admin', 'registrar', 'hod', 'lecturer', 'auditor'],
+    'results.enter' => ['lecturer'],
+    'results.approve' => ['admin', 'hod'],
+    'fees.view' => ['admin', 'registrar', 'bursar', 'auditor'],
+    'fees.create' => ['admin', 'bursar'],
+    'fees.pay' => ['bursar'],
+    'fees.waive' => ['admin'],
+    'academics.view' => ['admin', 'registrar', 'hod', 'lecturer', 'bursar', 'auditor'],
+    'academics.manage' => ['admin'],
+    'reports.view' => ['admin', 'registrar', 'hod', 'bursar', 'auditor'],
+    'audit.view' => ['admin', 'auditor'],
+    'users.manage' => ['admin'],
+    'settings.manage' => ['admin'],
+];
